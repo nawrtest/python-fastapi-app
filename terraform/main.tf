@@ -33,7 +33,7 @@ resource "kubernetes_config_map" "app_config" {
   }
 
   data = {
-    APP_NAME    = "api-Nour" 
+    APP_NAME    = "api-Nour"
     ENVIRONMENT = "production"
   }
 }
