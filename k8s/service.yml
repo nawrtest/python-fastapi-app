@@ -1,14 +1,13 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: fastapi-app
-  labels:
-    app: fastapi-app
+  name: fastapi-service
+  namespace: nawr1-dev
 spec:
   type: ClusterIP
   selector:
-    app: fastapi-app
+    app: fastapi
   ports:
-    - port: 80
+    - protocol: TCP
+      port: 80
       targetPort: 8000
-      protocol: TCP
