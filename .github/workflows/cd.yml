@@ -88,6 +88,8 @@ jobs:
     needs: [terraform-infra, docker-build-push]
     runs-on: ubuntu-latest
     environment: production
+    env:
+      NAMESPACE: ${{ vars.OPENSHIFT_NAMESPACE }}
 
     steps:
       - name: Récupérer le code
